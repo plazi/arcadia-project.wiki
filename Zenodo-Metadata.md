@@ -4,5 +4,6 @@
 
 
 # Related Issues
-* https://github.com/plazi/arcadia-project/labels/vocabulary
+* [Vocabulary issues](https://github.com/plazi/arcadia-project/labels/vocabulary)
+* [Treatment Titles](https://github.com/plazi/arcadia-project/issues/46#issuecomment-496167609)
 
