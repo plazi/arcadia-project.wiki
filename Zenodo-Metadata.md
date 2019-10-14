@@ -8,5 +8,5 @@
 
 # Related Issues
 * [Vocabulary issues](https://github.com/plazi/arcadia-project/labels/vocabulary)
-* [Treatment Titles](https://github.com/plazi/arcadia-project/issues/46#issuecomment-496167609)
+* Treatment Titles  https://github.com/plazi/arcadia-project/issues/46#issuecomment-496167609 https://github.com/plazi/arcadia-project/issues/104
 
