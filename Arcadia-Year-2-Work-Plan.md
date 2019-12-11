@@ -49,6 +49,10 @@ We will continue to actively publicize and promote BLR in the scientific communi
   - *create screencasts*
   - *create training plan*
   - *conduct workshops colocated with other events*
+    - Feb, Warszawa, Poland
+    - Mar, São Paulo, Brazil
+    - Sep, Washington DC, USA
+    - Oct, San Sebastian, España
 
 - Attend at least three major conferences, two in Europe and one in the United States or elsewhere
   - *see list of [upcoming meetings 2020](https://github.com/plazi/Plazi-Communications/wiki/News-and-Dates#upcoming-meetings-and-deadlines)*
