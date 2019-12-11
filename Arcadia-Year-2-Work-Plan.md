@@ -36,7 +36,7 @@ We aim for the BLR website to become the preferred stop for taxonomic discovery,
 We will continue to actively publicize and promote BLR in the scientific community. Specifically, we will: 
 
 - Provide a daily summary of new data liberated on Twitter and Facebook
-  - *instead of only providing the number of new treatments added daily, include a representative image from one of the treatments*
+  - *instead of only providing the number of new treatments added daily, include a representative image from one of the treatments. [see example](https://github.com/plazi/arcadia-project/issues/133#issue-536641909)*
   - *consider tweeting more than just once a day*
   - *broaden the audience of the existing Twitter account @plazi_treat*
 
