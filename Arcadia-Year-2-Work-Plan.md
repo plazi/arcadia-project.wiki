@@ -25,22 +25,24 @@ Since the extracted data and the APIs to access and use them will be new to the 
   - *applications in other languages such a R*
   - *applications for mobile platforms*
 
-## BLR Web Presence
-
-We aim for the BLR website to become the preferred stop for taxonomic discovery, education and research. Specifically, we will: 
-
-- Enhance the website with rich information discovery tools 
-- Brand and design the website; and 
-- Refine and test the UI 
-
 ## Outreach
 
 We will continue to actively publicize and promote BLR in the scientific community. Specifically, we will: 
+
+- We aim for the BLR website to become the preferred stop for taxonomic discovery, education and research. Specifically, we will: 
+  - *Enhance the website with rich information discovery tools*
+  - *Brand and design the website*
+  - *Refine and test the UI*
 
 - Provide a daily summary of new data liberated on Twitter and Facebook
   - *instead of only providing the number of new treatments added daily, include a representative image from one of the treatments. [see example](https://github.com/plazi/arcadia-project/issues/133#issue-536641909)*
   - *consider tweeting more than just once a day*
   - *broaden the audience of the existing Twitter account @plazi_treat*
+
+- Develop a roster of training resources and workshops
+  - *create screencasts*
+  - *create training plan*
+  - *conduct workshops colocated with other events*
 
 - Attend at least three major conferences, two in Europe and one in the United States or elsewhere
   - *see list of [upcoming meetings 2020](https://github.com/plazi/Plazi-Communications/wiki/News-and-Dates#upcoming-meetings-and-deadlines)*
