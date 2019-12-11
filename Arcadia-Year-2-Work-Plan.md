@@ -1,0 +1,40 @@
+## Liberation of data from scholarly publications. 
+
+We will process the back issues of the selected journals. The ranking of how often a journal is cited in bibliographic references and treatment citations will be used to select additional journals for conversion. This approach will help build a comprehensive, linked corpus of data. Specifically, we will: 
+
+- Improve online data quality control and correction tool; 
+- Set up ingestion of taxpub based articles; and 
+- Extend template based extraction of 70K additional treatments including those from the most relevant taxonomy journals 
+
+## Infrastructure
+
+All public-facing, production data will be migrated to Zenodo. This will include articles, their metadata, bibliographic references, the extracted images and treatments with links back to the source articles. The existing treatments will be migrated to Zenodo as well. Specifically, we will: 
+
+- Migrate existing TreatmenBank data to Zenodo; and 
+- Adjust the extraction process so new output goes to Zenodo 
+
+Challenge: Resolve the issue with correct markup of treatmentCitations
+
+## Interfaces, Discovery tools and APIs
+
+Since the extracted data and the APIs to access and use them will be new to the community-at-large, it will be helpful to have documentation, tutorials, and even applications that utilize these resources to demonstrate their potential. Specifically, we will: 
+
+- Create sample applications to demonstrate discovery and analytical capabilities of the API 
+
+## BLR Web Presence
+
+We aim for the BLR website to become the preferred stop for taxonomic discovery, education and research. Specifically, we will: 
+
+- Enhance the website with rich information discovery tools 
+- Brand and design the website; and 
+- Refine and test the UI 
+
+## Outreach
+
+We will continue to actively publicize and promote BLR in the scientific community. Specifically, we will: 
+
+- Provide a daily summary of new data liberated on Twitter and Facebook; 
+- Attend at least three major conferences, two in Europe and one in the United States or elsewhere; and 
+- Publish a scholarly publication describing our work 
+
+See list of [upcoming meetings 2020](https://github.com/plazi/Plazi-Communications/wiki/News-and-Dates#upcoming-meetings-and-deadlines)
