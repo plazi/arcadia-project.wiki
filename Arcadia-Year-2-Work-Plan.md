@@ -1,6 +1,6 @@
 ## Liberation of data from scholarly publications. 
 
-We will process the back issues of the selected journals. The ranking of how often a journal is cited in bibliographic references and treatment citations will be used to select additional journals for conversion. This approach will help build a comprehensive, linked corpus of data. Specifically, we will: 
+We will process the back issues of the selected journals using among other these criteria. 1. The ranking of how often a journal is cited in bibliographic references and treatment citations will be used to select additional journals for conversion. This approach will help build a comprehensive, linked corpus of data. 2. Journals that contribute significantly to reach the 50% goal. 3. Journals that contribute to build communities for users of the data. Specifically, we will: 
 
 - Improve online data quality control and correction tool
 - Set up ingestion of taxpub based articles
