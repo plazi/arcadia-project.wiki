@@ -8,7 +8,7 @@ We will process the back issues of the selected journals using among other these
 
 ## Infrastructure
 
-All public-facing, production data will be migrated to Zenodo. This will include articles, their metadata, bibliographic references, the extracted images and treatments with links back to the source articles. The existing treatments will be migrated to Zenodo as well. Specifically, we will: 
+All public-facing, production data will be migrated to Zenodo. This will include articles, their metadata, bibliographic references, the extracted images and treatments with links back to the source articles and other data or sources (eg GBIF). The existing treatments will be migrated to Zenodo as well. Specifically, we will: 
 
 - Migrate existing TreatmenBank data to Zenodo
   - *resolve the issue with correct markup of treatmentCitations*
