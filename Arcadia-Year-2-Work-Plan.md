@@ -11,8 +11,7 @@ We will process the back issues of the selected journals. The ranking of how oft
 All public-facing, production data will be migrated to Zenodo. This will include articles, their metadata, bibliographic references, the extracted images and treatments with links back to the source articles. The existing treatments will be migrated to Zenodo as well. Specifically, we will: 
 
 - Migrate existing TreatmenBank data to Zenodo
-
-*resolve the issue with correct markup of treatmentCitations*
+  - *resolve the issue with correct markup of treatmentCitations*
 
 - Adjust the extraction process so new output goes to Zenodo 
 
@@ -21,9 +20,8 @@ All public-facing, production data will be migrated to Zenodo. This will include
 Since the extracted data and the APIs to access and use them will be new to the community-at-large, it will be helpful to have documentation, tutorials, and even applications that utilize these resources to demonstrate their potential. Specifically, we will: 
 
 - Create sample applications to demonstrate discovery and analytical capabilities of the API
-
-*applications in other languages such a R*
-*applications for mobile platforms*
+  - *applications in other languages such a R*
+  - *applications for mobile platforms*
 
 ## BLR Web Presence
 
@@ -38,16 +36,13 @@ We aim for the BLR website to become the preferred stop for taxonomic discovery,
 We will continue to actively publicize and promote BLR in the scientific community. Specifically, we will: 
 
 - Provide a daily summary of new data liberated on Twitter and Facebook
-
-*instead of only providing the number of new treatments added daily, include a representative image from one of the treatments*
-*consider tweeting more than just once a day*
-*broaden the audience of the existing Twitter account @plazi_treat*
+  - *instead of only providing the number of new treatments added daily, include a representative image from one of the treatments*
+  - *consider tweeting more than just once a day*
+  - *broaden the audience of the existing Twitter account @plazi_treat*
 
 - Attend at least three major conferences, two in Europe and one in the United States or elsewhere
-
-*see list of [upcoming meetings 2020](https://github.com/plazi/Plazi-Communications/wiki/News-and-Dates#upcoming-meetings-and-deadlines)*
+  - *see list of [upcoming meetings 2020](https://github.com/plazi/Plazi-Communications/wiki/News-and-Dates#upcoming-meetings-and-deadlines)*
  
 - Publish a scholarly publication describing our work
-
-*a journal article introducing and describing a taxonomic treatment*
+  - *a journal article introducing and describing a taxonomic treatment*
 
