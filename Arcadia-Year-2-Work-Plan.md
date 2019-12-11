@@ -1,4 +1,4 @@
-## Liberation of data from scholarly publications. 
+## Liberation of data from scholarly publications
 
 We will process the back issues of the selected journals using among other these criteria:
 
