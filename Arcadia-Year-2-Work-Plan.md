@@ -32,6 +32,7 @@ Since the extracted data and the APIs to access and use them will be new to the 
   - *applications in other languages such as R*
   - *applications for mobile platforms*
 - Make documentation main topic at Arcadia [Spring Sprint](https://github.com/plazi/arcadia-project/issues/130)
+- Activate the user side [editing tool](https://github.com/plazi/Plazi-Communications/issues/977)
 
 ## Outreach
 
