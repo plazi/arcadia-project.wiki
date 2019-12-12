@@ -20,6 +20,7 @@ All public-facing, production data will be migrated to Zenodo. This will include
 
 - Migrate existing TreatmenBank data to Zenodo
   - *resolve the issue with correct markup of treatmentCitations*
+- Create a data import policy to Zenodo from TreatmentBank
 
 - Adjust the extraction process so new output goes to Zenodo 
 
