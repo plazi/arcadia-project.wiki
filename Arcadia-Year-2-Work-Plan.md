@@ -1,14 +1,12 @@
 ## Liberation of data from scholarly publications
 
-We will process the back issues of the selected journals using among other these criteria:
-
-1. The ranking of how often a journal is cited in bibliographic references and treatment citations will be used to select additional journals for conversion. This approach will help build a comprehensive, linked corpus of data. 
-2. Journals that contribute significantly to reach the 50% goal. 
-3. Journals that contribute to build communities for users of the data. 
-
 Specifically, we will: 
 
 - Create a list of journals to be targeted (see [possiblities](https://github.com/plazi/Plazi-Communications/wiki/Million-Treatment-Project#input-priorities-proposed))
+  - We will process the back issues of the selected journals using among other these criteria:
+    - The ranking of how often a journal is cited in bibliographic references and treatment citations will be used to select additional journals for conversion. This approach will help build a comprehensive, linked corpus of data. 
+    - Journals that contribute significantly to reach the 50% goal. 
+    - Journals that contribute to build communities for users of the data. 
 - Develop web scraping capacity and implement it for a select number of journals
 - Improve online data quality control and correction tool
 - Set up ingestion of taxpub based articles
@@ -33,12 +31,10 @@ Since the extracted data and the APIs to access and use them will be new to the 
 
 ## Outreach
 
-We will continue to actively publicize and promote BLR in the scientific community. Specifically, we will: 
-
-- We aim for the BLR website to become the preferred stop for taxonomic discovery, education and research. Specifically, we will: 
-  - *Enhance the website with rich information discovery tools*
-  - *Brand and design the website*
-  - *Refine and test the UI*
+We will continue to actively publicize and promote BLR in the scientific community with the aim of it becoming the preferred stop for taxonomic discovery, education and research. Specifically, we will: 
+- Enhance the website with rich information discovery tools
+- Brand and design the website
+- Refine and test the UI
 
 - Provide a daily summary of new data liberated on Twitter and Facebook
   - *instead of only providing the number of new treatments added daily, include a representative image from one of the treatments. [see example](https://github.com/plazi/arcadia-project/issues/133#issue-536641909)*
