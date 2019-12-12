@@ -21,7 +21,7 @@ All public-facing, production data will be migrated to Zenodo. This will include
 - Migrate existing TreatmenBank data to Zenodo
   - *resolve the issue with correct markup of treatmentCitations*
 - Create a data import policy to Zenodo from TreatmentBank
-
+- Implement service in Zenodo/BLR to start automated processing of articles in TreatmentBank and update deposit accordingly
 - Adjust the extraction process so new output goes to Zenodo 
 
 ## Interfaces, Discovery tools and APIs
@@ -33,6 +33,7 @@ Since the extracted data and the APIs to access and use them will be new to the 
   - *applications for mobile platforms*
 - Make documentation main topic at Arcadia [Spring Sprint](https://github.com/plazi/arcadia-project/issues/130)
 - Activate the user side [editing tool](https://github.com/plazi/Plazi-Communications/issues/977)
+
 
 ## Outreach
 
