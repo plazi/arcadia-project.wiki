@@ -49,7 +49,7 @@ We will continue to actively publicize and promote BLR in the scientific communi
     - Mar, São Paulo, Brazil
     - Sep, Washington DC, USA
     - Oct, San Sebastian, España
-      - *send proposal to Force11*: https://www.force11.org/meetings/force2020
+      - *[send proposal to Force11](https://www.force11.org/meetings/force2020)*
 
 - Attend at least three major conferences, two in Europe and one in the United States or elsewhere
   - *see list of [upcoming meetings 2020](https://github.com/plazi/Plazi-Communications/wiki/News-and-Dates#upcoming-meetings-and-deadlines)*
