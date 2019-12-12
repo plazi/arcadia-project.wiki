@@ -13,6 +13,7 @@ Specifically, we will:
 - Set up ingestion of taxpub based articles
 - Extend template based extraction of 70K additional treatments including those from the most relevant taxonomy journals
 - Implement the [import of JATS based articles](https://github.com/plazi/dcl_conversion) (e.g. Order out of chaos, Flora der Schweiz) 
+- Extract author affiliation from publication in GGI workflow
 
 ## Infrastructure
 
