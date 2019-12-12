@@ -29,7 +29,7 @@ All public-facing, production data will be migrated to Zenodo. This will include
 Since the extracted data and the APIs to access and use them will be new to the community-at-large, it will be helpful to have documentation, tutorials, and even applications that utilize these resources to demonstrate their potential. Specifically, we will: 
 
 - Create sample applications to demonstrate discovery and analytical capabilities of the API
-  - *applications in other languages such a R*
+  - *applications in other languages such as R*
   - *applications for mobile platforms*
 - Make documentation main topic at Arcadia [Spring Sprint](https://github.com/plazi/arcadia-project/issues/130)
 
