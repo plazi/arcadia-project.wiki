@@ -11,7 +11,8 @@ Specifically, we will:
 - Develop web scraping capacity and implement it for a select number of journals
 - Improve online data quality control and correction tool
 - Set up ingestion of taxpub based articles
-- Extend template based extraction of 70K additional treatments including those from the most relevant taxonomy journals 
+- Extend template based extraction of 70K additional treatments including those from the most relevant taxonomy journals
+- Implement the [import of JATS based articles](https://github.com/plazi/dcl_conversion) (e.g. Order out of chaos, Flora der Schweiz) 
 
 ## Infrastructure
 
