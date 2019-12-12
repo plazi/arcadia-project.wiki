@@ -1,3 +1,5 @@
+## Arcadia project general [workplan](https://github.com/plazi/Plazi-Communications/wiki/Arcadia#workplan)
+
 ## Liberation of data from scholarly publications
 
 Specifically, we will: 
