@@ -3,6 +3,7 @@
 Specifically, we will: 
 
 - Create a list of journals to be targeted (see [possiblities](https://github.com/plazi/Plazi-Communications/wiki/Million-Treatment-Project#input-priorities-proposed))
+  - We will process daily the selected journals, with the goal to automate detection of new articles, import, processing, preparing QC reports, upload and dissemination
   - We will process the back issues of the selected journals using among other these criteria:
     - The ranking of how often a journal is cited in bibliographic references and treatment citations will be used to select additional journals for conversion. This approach will help build a comprehensive, linked corpus of data. 
     - Journals that contribute significantly to reach the 50% goal. 
