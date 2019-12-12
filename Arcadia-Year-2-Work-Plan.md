@@ -31,6 +31,7 @@ Since the extracted data and the APIs to access and use them will be new to the 
 - Create sample applications to demonstrate discovery and analytical capabilities of the API
   - *applications in other languages such a R*
   - *applications for mobile platforms*
+- Make documentation main topic at Arcadia [Spring Sprint](https://github.com/plazi/arcadia-project/issues/130)
 
 ## Outreach
 
