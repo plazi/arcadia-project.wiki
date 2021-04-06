@@ -12,3 +12,7 @@ The Arcadia Project
 # Arcadia Workplan
 1. Year 1
 2. [Year 2](https://github.com/plazi/arcadia-project/wiki/Arcadia-Year-2-Work-Plan)
+
+# Arcadia 2 Proposal
+1. [Preproposal](https://docs.google.com/document/d/18YddYUxo1gapGAW3Ki1FyEbbKak6EAoKXglfEvLO3ug/edit#heading=h.lct0e8q0udut)
+2. [Folder](https://drive.google.com/drive/folders/1XiW3Ez5dU5K0nX5s8fuAOd6bEydSmn-m?usp=sharing)
