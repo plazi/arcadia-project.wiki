@@ -17,7 +17,7 @@ The Arcadia Project
 
 ### [[Zenodo Metadata]]
 
-# Arcadia 2 (2022-2025)
+# [[Arcadia 2 (2022-2025)]]
 
 ## Proposal
 
