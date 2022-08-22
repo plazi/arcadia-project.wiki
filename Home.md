@@ -1,6 +1,6 @@
 The Arcadia Project
 
-# Arcadia 1 (2017-2020)
+# [[Arcadia 1 (2017-2020)]]
 
 ## Proposal
 
