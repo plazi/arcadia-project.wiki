@@ -45,7 +45,7 @@ The Arcadia Project
 * Feb Arcadia sprint 2, CERN
 
 ### 2022
-* Sep 26-30. [Arcadia sprint 1](https://github.com/plazi/arcadia-2/projects/4), CERN
+* Sep 26-30. Arcadia sprint 1 [Description](https://github.com/plazi/arcadia-2/blob/main/sprint%201%2020220930.md), [project/issues](https://github.com/plazi/arcadia-2/projects/4),  CERN
 
 ## grant preparation, workplan
 * [folder](https://drive.google.com/drive/folders/1XiW3Ez5dU5K0nX5s8fuAOd6bEydSmn-m) plazi GmbH
